@@ -1,169 +1,160 @@
 # Healtho Content Brief
-> Generated: 2026-11-17 · Week 47 · Topic 7 of 10
+> Generated: 2026-11-24 · Week 48 · Topic 8 of 10
 
 ---
 
-## Topic: FOODS TO EAT FOR BETTER SLEEP
+## Topic: HIGH CALORIE HEALTHY FOODS
 
 
 
-# 📋 POST BRIEF: FOODS TO EAT FOR BETTER SLEEP
+# 📋 POST BRIEF: HIGH CALORIE HEALTHY FOODS
 
-**Campaign:** Sleep × Nutrition Series
+**Campaign:** Healthy Weight Gain Series
 **Platforms:** Instagram @healtho_10k · TikTok @healtho_10k · X @HealthO_10k
-**Format:** Carousel (5 slides — 1 title + 4 category grids)
+**Format:** Carousel (5 slides — 1 title card + 4 category slides)
 
 ---
 
-## 🎨 SLIDE 1 — TITLE CARD
+## 🖼️ SLIDE BREAKDOWN
 
-**Headline:** FOODS TO EAT FOR BETTER SLEEP
-**Subline:** Bad sleep is often a nutrition problem in disguise.
-**Footer:** Swipe → to see the data | @healtho_10k
+### SLIDE 1 — Title Card
 
----
-
-## 🟢 SLIDE 2 — MELATONIN-RICH FOODS
-
-**Subtitle:** *Triggers your body's natural sleep signals*
-
-| # | Food | Kcal per 100 g | Key Macro |
-|---|------|-----------------|-----------|
-| 1 | **Tart Cherry Juice (unsweetened)** | 50 kcal | 12.2 g carbs |
-| 2 | **Pistachios (raw)** | 560 kcal | 20.2 g protein |
-| 3 | **Goji Berries (dried)** | 349 kcal | 14.3 g protein |
-| 4 | **Rolled Oats (dry)** | 379 kcal | 13.2 g protein |
-
-> *Why it matters:* These foods contain naturally occurring melatonin — the hormone your brain produces to signal "time to sleep." Eating them 1–2 hours before bed can support your circadian rhythm without supplements.
+> **HIGH CALORIE HEALTHY FOODS**
+> *Gaining weight the healthy way is harder than it looks.*
 
 ---
 
-## 🔵 SLIDE 3 — MAGNESIUM-RICH FOODS
+### SLIDE 2 — Calorie-Dense Nuts & Seeds
+**Subtitle:** *Healthy fats and micronutrients in every handful*
 
-**Subtitle:** *Relaxes muscles and calms the nervous system*
+| # | Food | kcal / 100 g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | **Almonds** | 579 kcal | 21.2 g protein |
+| 2 | **Walnuts** | 654 kcal | 65.2 g fat |
+| 3 | **Sunflower Seeds** | 584 kcal | 20.8 g protein |
+| 4 | **Chia Seeds** | 486 kcal | 34.4 g fiber |
 
-| # | Food | Kcal per 100 g | Key Macro |
-|---|------|-----------------|-----------|
-| 1 | **Pumpkin Seeds (raw)** | 559 kcal | 30.2 g protein |
-| 2 | **Dark Chocolate (70–85% cacao)** | 598 kcal | 7.8 g protein |
-| 3 | **Spinach (raw)** | 23 kcal | 2.9 g protein |
-| 4 | **Black Beans (boiled)** | 132 kcal | 8.9 g protein |
-
-> *Why it matters:* Magnesium activates the parasympathetic nervous system — your "rest and digest" mode. Low magnesium is linked to restless sleep and nighttime waking.
-
----
-
-## 🟣 SLIDE 4 — TRYPTOPHAN SOURCES
-
-**Subtitle:** *Precursor to serotonin & melatonin production*
-
-| # | Food | Kcal per 100 g | Key Macro |
-|---|------|-----------------|-----------|
-| 1 | **Turkey Breast (roasted)** | 135 kcal | 30.1 g protein |
-| 2 | **Eggs (whole, hard-boiled)** | 155 kcal | 12.6 g protein |
-| 3 | **Cottage Cheese (2% fat)** | 84 kcal | 11.8 g protein |
-| 4 | **Banana (raw)** | 89 kcal | 1.1 g protein · 22.8 g carbs |
-
-> *Why it matters:* Tryptophan is an essential amino acid your body converts into serotonin, then melatonin. Pairing tryptophan foods with a small carb source (like banana or oats) helps it cross the blood-brain barrier more efficiently.
+> *Source: USDA FoodData Central*
 
 ---
 
-## 🔴 SLIDE 5 — FOODS TO AVOID AT NIGHT
+### SLIDE 3 — Healthy Fats
+**Subtitle:** *9 kcal per gram — the most energy-dense macro*
 
-**Subtitle:** *These disrupt deep sleep cycles*
+| # | Food | kcal / 100 g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | **Avocado** | 160 kcal | 14.7 g fat |
+| 2 | **Extra Virgin Olive Oil** | 884 kcal | 100 g fat |
+| 3 | **Natural Peanut Butter** | 588 kcal | 25.1 g protein |
+| 4 | **Dark Chocolate (70–85%)** | 598 kcal | 42.6 g fat |
 
-| # | Food | Kcal per 100 g | Disruption Factor |
-|---|------|-----------------|-------------------|
-| 1 | **Coffee (brewed, black)** | 2 kcal | ~95 mg caffeine per 240 ml — blocks adenosine receptors for up to 6 hours |
-| 2 | **Milk Chocolate** | 535 kcal | ~20 mg caffeine + 43.4 g sugar per 100 g — spikes blood sugar before bed |
-| 3 | **Hot Sauce / Spicy Peppers** | 11 kcal | Capsaicin raises core body temperature — directly opposes the cooling your body needs to initiate sleep |
-| 4 | **Pepperoni Pizza (frozen, prepared)** | 266 kcal | 10.1 g saturated fat — high-fat meals delay gastric emptying and reduce sleep efficiency |
-
-> *Why it matters:* Caffeine, excess sugar, capsaicin, and high saturated fat close to bedtime independently reduce time spent in deep and REM sleep stages.
+> *Source: USDA FoodData Central*
 
 ---
 
-## 📸 1 — INSTAGRAM CAPTION
+### SLIDE 4 — Complex Carbohydrates
+**Subtitle:** *Sustained energy for training and recovery*
 
-> Bad sleep is often a nutrition problem in disguise.
+| # | Food | kcal / 100 g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | **Rolled Oats (dry)** | 379 kcal | 67.7 g carbs |
+| 2 | **Quinoa (dry)** | 368 kcal | 64.2 g carbs |
+| 3 | **Sweet Potato (raw)** | 86 kcal | 20.1 g carbs |
+| 4 | **Brown Rice (dry)** | 370 kcal | 77.2 g carbs |
+
+> *Source: USDA FoodData Central*
+
+---
+
+### SLIDE 5 — Protein-Dense Dairy
+**Subtitle:** *Calories plus muscle support in every serving*
+
+| # | Food | kcal / 100 g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | **Whole Milk Greek Yogurt** | 97 kcal | 9.0 g protein |
+| 2 | **Cheddar Cheese** | 403 kcal | 24.9 g protein |
+| 3 | **Whole Milk** | 61 kcal | 3.3 g protein |
+| 4 | **Cottage Cheese (4% fat)** | 98 kcal | 11.1 g protein |
+
+> *Source: USDA FoodData Central*
+
+---
+
+## 📝 PLATFORM CAPTIONS
+
+### 1. INSTAGRAM CAPTION
+
+> Gaining weight the healthy way is harder than it looks.
 >
-> Before you blame your mattress or your screen time, look at your plate. Research shows that specific nutrients — melatonin, magnesium, and tryptophan — directly influence how fast you fall asleep, how deep you stay, and how rested you wake up. The best part? You don't need supplements. These are all grocery-store foods you can add to your evening routine tonight.
+> Most "just eat more" advice ignores the quality of those calories. These 16 foods pack serious energy density — from 654 kcal/100 g walnuts to 884 kcal/100 g olive oil — without relying on processed junk. Every pick is a real grocery-store item you can add to meals starting today.
 >
-> 👉 Track your evening meals on **Healtho** and start connecting what you eat to how you sleep. Download free — link in bio.
+> 📲 Track your daily surplus and hit your calorie target with **Healtho** — link in bio.
 >
-> #SleepBetter #NutritionTips #HealthyEating #SleepHacks #FoodIsMedicine #HealthoApp #MacroTracking #MealPlanning #WholeFoods
+> #HighCalorieFoods #HealthyWeightGain #CalorieSurplus #BulkingDiet #NutritionFacts #HealthoApp #MacroTracking #GainWeightHealthy #MealPrepIdeas
 
 ---
 
-## 🎵 2 — TIKTOK CAPTION
+### 2. TIKTOK CAPTION
 
-> Bad sleep? It might be a nutrition problem 🧠🌙
+> Gaining weight the healthy way is harder than it looks 👀 Here are 16 calorie-dense whole foods you can find at any grocery store — track them all on Healtho 📲
 >
-> These 12 foods help you fall asleep faster — and 4 foods you need to cut after 6pm. Save this for your next grocery run. Track it all on Healtho 👇
->
-> #SleepHacks #NutritionTok #HealthyEating #FoodScience #Healtho
+> #HealthyWeightGain #CalorieSurplus #HighCalorieFoods #BulkingTips #Healtho
 
 ---
 
-## 🐦 3 — X (TWITTER) CAPTION
+### 3. X (TWITTER) CAPTION
 
-> 73% of adults don't get enough magnesium — and it's wrecking their sleep.
+> Walnuts: 654 kcal per 100 g. Olive oil: 884 kcal per 100 g. Oats: 379 kcal per 100 g.
 >
-> Here's the breakdown of 16 foods that fix (or ruin) your sleep, with real calorie + macro data 🧵
+> Gaining weight the healthy way doesn't mean eating junk — it means knowing which whole foods actually pack density.
+>
+> Here's the breakdown 🧵👇
 >
 > Save this.
 >
-> #SleepScience #NutritionData #HealthoApp #Macros
+> #HealthyWeightGain #CalorieSurplus #NutritionData #Healtho
 
 ---
 
-## 🖼️ 4 — CANVA PHOTO NOTES
+## 🎨 CANVA PHOTO NOTES
 
 ### Slide 1 — Title Card
-- **Background:** Deep navy or midnight blue gradient
-- **Accent:** Soft moonlight yellow for headline text
-- **Imagery:** Subtle crescent moon icon or pillow/zzz motif — keep it clean and data-forward, not "spa vibes"
-- **Logo:** @healtho_10k bottom-centre, white
+- **Search:** "healthy food flat lay dark background"
+- **Style:** Moody, dark green or charcoal background. Bold sans-serif white text. Subtle food texture in background (scattered nuts, avocado halves, oat flakes out of focus).
+- **Mood:** Bold, editorial, clean.
 
-### Slide 2 — Melatonin-Rich Foods (2×2 Grid)
-- **Search terms:** `tart cherry juice glass dark background`, `raw pistachios white bowl overhead`, `dried goji berries wooden spoon`, `rolled oats bowl rustic`
-- **Mood:** Warm, evening-toned — amber lighting, dark wood or slate surfaces
-- **Style:** Flat lay, single-ingredient hero shots, natural light or warm tungsten
+### Slide 2 — Nuts & Seeds
+- **Search:** "almonds top view," "walnuts wooden bowl," "sunflower seeds close up," "chia seeds spoon"
+- **Style:** Overhead / flat-lay shots. Natural light on wood or marble surfaces. Each photo cropped to a square for the 2×2 grid.
+- **Colour palette:** Warm browns, golden tones, earthy neutrals.
 
-### Slide 3 — Magnesium-Rich Foods (2×2 Grid)
-- **Search terms:** `pumpkin seeds scattered dark slate`, `dark chocolate squares broken close-up`, `fresh spinach leaves bowl top-down`, `black beans cooked white bowl`
-- **Mood:** Rich and earthy — deep greens, browns, dark chocolate tones
-- **Style:** Close-up texture shots, moody food photography, shallow depth of field
+### Slide 3 — Healthy Fats
+- **Search:** "avocado halved marble," "olive oil pouring glass," "peanut butter jar spoon," "dark chocolate pieces broken"
+- **Style:** Close-up hero shots. Rich, vibrant colour. Slightly moody lighting — think food-magazine aesthetic.
+- **Colour palette:** Deep greens, golden amber, dark brown chocolate tones.
 
-### Slide 4 — Tryptophan Sources (2×2 Grid)
-- **Search terms:** `sliced turkey breast plate clean`, `hard boiled eggs halved marble surface`, `cottage cheese small bowl spoon`, `banana whole and sliced light background`
-- **Mood:** Clean and bright but soft — think late-afternoon kitchen light
-- **Style:** Minimal props, white/neutral backgrounds, high contrast with soft shadows
+### Slide 4 — Complex Carbohydrates
+- **Search:** "rolled oats bowl overhead," "quinoa dry grain scoop," "sweet potato whole raw," "brown rice wooden spoon"
+- **Style:** Clean, bright natural light. White or light linen backgrounds. Emphasise texture and grain detail.
+- **Colour palette:** Warm whites, soft oranges, golden beiges.
 
-### Slide 5 — Foods to Avoid at Night (2×2 Grid)
-- **Search terms:** `black coffee cup dark background steam`, `milk chocolate bar unwrapped`, `hot sauce bottle red peppers`, `frozen pepperoni pizza close-up`
-- **Mood:** Red-tinted caution energy — use a subtle red overlay or red accent borders to signal "avoid"
-- **Style:** Still appetizing photography (not demonizing) but framed with ❌ or 🚫 icon overlays in the corner of each quadrant
-
-### Typography Across All Slides
-- **Font pairing:** Bold sans-serif headline (e.g., Montserrat Bold) + clean body text (e.g., Inter or DM Sans)
-- **Data callouts:** Kcal and macro numbers in a contrasting pill/badge shape for scanability
-- **Colour coding:** Green badge = eat · Red badge = avoid
+### Slide 5 — Protein-Dense Dairy
+- **Search:** "greek yogurt bowl berries," "cheddar cheese block slice," "whole milk glass pour," "cottage cheese white bowl"
+- **Style:** Fresh, bright, slightly cool-toned lighting. White and cream backgrounds. Clean and appetising.
+- **Colour palette:** Creamy whites, pale yellows, soft cool tones.
 
 ---
 
-## ✅ PRE-PUBLISH CHECKLIST
-
-- [ ] All calorie and macro values cross-referenced with USDA FoodData Central
-- [ ] No supplement or pharmaceutical claims — food only
-- [ ] CTA in every caption routes to Healtho app download
-- [ ] Alt-text written for accessibility on Instagram
-- [ ] Slide aspect ratio: 1080 × 1080 px (Instagram square carousel)
-- [ ] TikTok version: consider animating slides as 9:16 slideshow with voiceover
+### ✅ DESIGN CONSISTENCY RULES
+- **Font:** Use Healtho brand sans-serif (bold for food names, regular for data).
+- **Data overlay:** Each food photo gets a small bottom-left tag: `Food Name · XXX kcal · Key Macro`.
+- **Brand watermark:** @healtho_10k bottom-right on every slide.
+- **Grid format:** Strict 2×2 with 8–12 px white gutters between photos.
+- **CTA slide (optional Slide 6):** "Track these foods in Healtho → Link in bio" with app mockup screenshot.
 
 ---
 
-*Brief prepared for Healtho content team. Nutritional data sourced from USDA FoodData Central. Verify all values before final design.*
+*All nutritional values sourced from USDA FoodData Central. Confirm final numbers against current USDA entries before publishing.*
 
 ---
 *Generated by Healtho Content Automation*
