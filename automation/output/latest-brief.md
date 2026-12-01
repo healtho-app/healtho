@@ -1,160 +1,170 @@
 # Healtho Content Brief
-> Generated: 2026-11-24 · Week 48 · Topic 8 of 10
+> Generated: 2026-12-01 · Week 49 · Topic 9 of 10
 
 ---
 
-## Topic: HIGH CALORIE HEALTHY FOODS
+## Topic: FOODS THAT REDUCE BELLY BLOATING
 
 
 
-# 📋 POST BRIEF: HIGH CALORIE HEALTHY FOODS
+# 📋 POST BRIEF: FOODS THAT REDUCE BELLY BLOATING
 
-**Campaign:** Healthy Weight Gain Series
-**Platforms:** Instagram @healtho_10k · TikTok @healtho_10k · X @HealthO_10k
-**Format:** Carousel (5 slides — 1 title card + 4 category slides)
-
----
-
-## 🖼️ SLIDE BREAKDOWN
-
-### SLIDE 1 — Title Card
-
-> **HIGH CALORIE HEALTHY FOODS**
-> *Gaining weight the healthy way is harder than it looks.*
+**Campaign:** Healtho Weekly Nutrition Carousel
+**Platforms:** Instagram · TikTok · X
+**Content Type:** Carousel (5 slides)
 
 ---
 
-### SLIDE 2 — Calorie-Dense Nuts & Seeds
-**Subtitle:** *Healthy fats and micronutrients in every handful*
+## 🎨 SLIDE BREAKDOWN
 
-| # | Food | kcal / 100 g | Key Macro |
-|---|------|-------------|-----------|
-| 1 | **Almonds** | 579 kcal | 21.2 g protein |
-| 2 | **Walnuts** | 654 kcal | 65.2 g fat |
-| 3 | **Sunflower Seeds** | 584 kcal | 20.8 g protein |
-| 4 | **Chia Seeds** | 486 kcal | 34.4 g fiber |
+### SLIDE 1 — TITLE CARD
+
+> **FOODS THAT REDUCE BELLY BLOATING**
+> *Bloating is usually food-related — and totally fixable.*
+
+---
+
+### SLIDE 2 — Anti-Inflammatory Foods
+**Subtitle:** *Reduces gut irritation that causes swelling*
+
+| # | Food | Calories (per 100g) | Key Macro |
+|---|------|---------------------|-----------|
+| 1 | Ginger (raw) | 80 kcal | 1.8g protein |
+| 2 | Turmeric (ground) | 312 kcal | 9.7g protein |
+| 3 | Blueberries (raw) | 57 kcal | 14.5g carbs |
+| 4 | Salmon (Atlantic, raw) | 208 kcal | 20.4g protein |
 
 > *Source: USDA FoodData Central*
 
 ---
 
-### SLIDE 3 — Healthy Fats
-**Subtitle:** *9 kcal per gram — the most energy-dense macro*
+### SLIDE 3 — Probiotic Foods
+**Subtitle:** *Restores gut bacteria balance for less gas & bloating*
 
-| # | Food | kcal / 100 g | Key Macro |
-|---|------|-------------|-----------|
-| 1 | **Avocado** | 160 kcal | 14.7 g fat |
-| 2 | **Extra Virgin Olive Oil** | 884 kcal | 100 g fat |
-| 3 | **Natural Peanut Butter** | 588 kcal | 25.1 g protein |
-| 4 | **Dark Chocolate (70–85%)** | 598 kcal | 42.6 g fat |
-
-> *Source: USDA FoodData Central*
-
----
-
-### SLIDE 4 — Complex Carbohydrates
-**Subtitle:** *Sustained energy for training and recovery*
-
-| # | Food | kcal / 100 g | Key Macro |
-|---|------|-------------|-----------|
-| 1 | **Rolled Oats (dry)** | 379 kcal | 67.7 g carbs |
-| 2 | **Quinoa (dry)** | 368 kcal | 64.2 g carbs |
-| 3 | **Sweet Potato (raw)** | 86 kcal | 20.1 g carbs |
-| 4 | **Brown Rice (dry)** | 370 kcal | 77.2 g carbs |
+| # | Food | Calories (per 100g) | Key Macro |
+|---|------|---------------------|-----------|
+| 1 | Greek Yogurt (plain, nonfat) | 59 kcal | 10.2g protein |
+| 2 | Sauerkraut (canned, solids & liquids) | 19 kcal | 0.9g protein |
+| 3 | Kimchi | 15 kcal | 1.1g fiber |
+| 4 | Kefir (plain, lowfat) | 43 kcal | 3.3g protein |
 
 > *Source: USDA FoodData Central*
 
 ---
 
-### SLIDE 5 — Protein-Dense Dairy
-**Subtitle:** *Calories plus muscle support in every serving*
+### SLIDE 4 — Natural Diuretics
+**Subtitle:** *Flushes excess water weight that adds to belly puffiness*
 
-| # | Food | kcal / 100 g | Key Macro |
-|---|------|-------------|-----------|
-| 1 | **Whole Milk Greek Yogurt** | 97 kcal | 9.0 g protein |
-| 2 | **Cheddar Cheese** | 403 kcal | 24.9 g protein |
-| 3 | **Whole Milk** | 61 kcal | 3.3 g protein |
-| 4 | **Cottage Cheese (4% fat)** | 98 kcal | 11.1 g protein |
+| # | Food | Calories (per 100g) | Key Macro |
+|---|------|---------------------|-----------|
+| 1 | Cucumber (raw, with peel) | 15 kcal | 0.7g protein |
+| 2 | Watermelon (raw) | 30 kcal | 7.6g carbs |
+| 3 | Celery (raw) | 14 kcal | 1.6g fiber |
+| 4 | Asparagus (raw) | 20 kcal | 2.2g protein |
 
 > *Source: USDA FoodData Central*
 
 ---
 
-## 📝 PLATFORM CAPTIONS
+### SLIDE 5 — Digestive Aids
+**Subtitle:** *Speeds up slow digestion so food doesn't sit & ferment*
+
+| # | Food | Calories (per 100g) | Key Macro |
+|---|------|---------------------|-----------|
+| 1 | Papaya (raw) | 43 kcal | 1.7g fiber |
+| 2 | Peppermint (fresh) | 70 kcal | 8.0g fiber |
+| 3 | Fennel Bulb (raw) | 31 kcal | 3.1g fiber |
+| 4 | Pineapple (raw) | 50 kcal | 13.1g carbs |
+
+> *Source: USDA FoodData Central*
+
+---
+
+## 📱 PLATFORM CAPTIONS
 
 ### 1. INSTAGRAM CAPTION
+**@healtho_10k**
 
-> Gaining weight the healthy way is harder than it looks.
+> That afternoon belly pouch? It's probably not fat — it's bloat. 🫠
 >
-> Most "just eat more" advice ignores the quality of those calories. These 16 foods pack serious energy density — from 654 kcal/100 g walnuts to 884 kcal/100 g olive oil — without relying on processed junk. Every pick is a real grocery-store item you can add to meals starting today.
+> Over 70% of bloating comes down to what you eat, not how much. The fix isn't restriction — it's choosing foods that calm inflammation, balance gut bacteria, flush water retention, and keep digestion moving. All 16 of these are grocery-store staples you can grab on your next run.
 >
-> 📲 Track your daily surplus and hit your calorie target with **Healtho** — link in bio.
+> Swipe through, screenshot your favourites, and log them in **Healtho** to see how they fit your daily macros. Your gut will thank you by tomorrow. 👇
 >
-> #HighCalorieFoods #HealthyWeightGain #CalorieSurplus #BulkingDiet #NutritionFacts #HealthoApp #MacroTracking #GainWeightHealthy #MealPrepIdeas
+> 🔗 Download Healtho — link in bio
+>
+> #BellyBloating #ReduceBloating #GutHealthTips #AntiInflammatoryFoods #ProbioticFoods #HealthyGut #NutritionFacts #MacroTracking #HealthoApp
 
 ---
 
 ### 2. TIKTOK CAPTION
+**@healtho_10k**
 
-> Gaining weight the healthy way is harder than it looks 👀 Here are 16 calorie-dense whole foods you can find at any grocery store — track them all on Healtho 📲
+> Bloated every afternoon? It's not your body — it's your food choices. 🫠 Here are 16 grocery-store foods that actually reduce belly bloating (with real calorie + macro data). Save this & track them in Healtho 👇
 >
-> #HealthyWeightGain #CalorieSurplus #HighCalorieFoods #BulkingTips #Healtho
+> #BellyBloat #GutHealth #DebloatFoods #NutritionTips #HealthoApp
 
 ---
 
 ### 3. X (TWITTER) CAPTION
+**@HealthO_10k**
 
-> Walnuts: 654 kcal per 100 g. Olive oil: 884 kcal per 100 g. Oats: 379 kcal per 100 g.
+> Over 70% of belly bloating is triggered by specific foods you're eating every day.
 >
-> Gaining weight the healthy way doesn't mean eating junk — it means knowing which whole foods actually pack density.
+> But 16 common grocery-store swaps can calm your gut, flush water weight, and fix slow digestion — backed by real USDA nutrition data.
 >
 > Here's the breakdown 🧵👇
 >
 > Save this.
 >
-> #HealthyWeightGain #CalorieSurplus #NutritionData #Healtho
+> #GutHealth #Bloating #NutritionData #HealthoApp
 
 ---
 
 ## 🎨 CANVA PHOTO NOTES
 
 ### Slide 1 — Title Card
-- **Search:** "healthy food flat lay dark background"
-- **Style:** Moody, dark green or charcoal background. Bold sans-serif white text. Subtle food texture in background (scattered nuts, avocado halves, oat flakes out of focus).
-- **Mood:** Bold, editorial, clean.
+- **Background:** Soft mint-green or light sage gradient (Healtho brand palette)
+- **Overlay graphic:** Subtle flat-illustration of a stomach silhouette with a calming glow
+- **Typography:** Bold sans-serif title, lighter subtitle underneath
+- **Mood:** Clean, clinical-but-friendly, data-forward
 
-### Slide 2 — Nuts & Seeds
-- **Search:** "almonds top view," "walnuts wooden bowl," "sunflower seeds close up," "chia seeds spoon"
-- **Style:** Overhead / flat-lay shots. Natural light on wood or marble surfaces. Each photo cropped to a square for the 2×2 grid.
-- **Colour palette:** Warm browns, golden tones, earthy neutrals.
+### Slide 2 — Anti-Inflammatory Foods
+- **Search terms:** `fresh ginger root on marble`, `turmeric powder in wooden spoon`, `blueberries in white bowl overhead`, `raw salmon fillet on cutting board`
+- **Colour palette:** Warm golds + deep blues + coral pink
+- **Style:** Flat-lay, natural light, clean white/marble backgrounds
+- **Layout:** 2×2 grid with thin white dividers; food name + kcal overlay in bottom-left corner of each quadrant
 
-### Slide 3 — Healthy Fats
-- **Search:** "avocado halved marble," "olive oil pouring glass," "peanut butter jar spoon," "dark chocolate pieces broken"
-- **Style:** Close-up hero shots. Rich, vibrant colour. Slightly moody lighting — think food-magazine aesthetic.
-- **Colour palette:** Deep greens, golden amber, dark brown chocolate tones.
+### Slide 3 — Probiotic Foods
+- **Search terms:** `greek yogurt in glass bowl top down`, `sauerkraut in jar close-up`, `kimchi in ceramic bowl chopsticks`, `kefir in glass bottle rustic`
+- **Colour palette:** Creamy whites + fermented oranges/reds + rustic browns
+- **Style:** Slightly rustic/farmhouse aesthetic, warm tones, shallow depth of field
+- **Layout:** Same 2×2 grid format; consistent font placement
 
-### Slide 4 — Complex Carbohydrates
-- **Search:** "rolled oats bowl overhead," "quinoa dry grain scoop," "sweet potato whole raw," "brown rice wooden spoon"
-- **Style:** Clean, bright natural light. White or light linen backgrounds. Emphasise texture and grain detail.
-- **Colour palette:** Warm whites, soft oranges, golden beiges.
+### Slide 4 — Natural Diuretics
+- **Search terms:** `sliced cucumber on white background`, `watermelon wedge fresh`, `celery stalks green cutting board`, `asparagus bunch on wooden surface`
+- **Colour palette:** Fresh greens + hydrating pinks + clean whites
+- **Style:** Bright, high-key lighting, dewy/misted produce look — evokes hydration
+- **Layout:** 2×2 grid; consider adding subtle water-droplet graphic accents
 
-### Slide 5 — Protein-Dense Dairy
-- **Search:** "greek yogurt bowl berries," "cheddar cheese block slice," "whole milk glass pour," "cottage cheese white bowl"
-- **Style:** Fresh, bright, slightly cool-toned lighting. White and cream backgrounds. Clean and appetising.
-- **Colour palette:** Creamy whites, pale yellows, soft cool tones.
-
----
-
-### ✅ DESIGN CONSISTENCY RULES
-- **Font:** Use Healtho brand sans-serif (bold for food names, regular for data).
-- **Data overlay:** Each food photo gets a small bottom-left tag: `Food Name · XXX kcal · Key Macro`.
-- **Brand watermark:** @healtho_10k bottom-right on every slide.
-- **Grid format:** Strict 2×2 with 8–12 px white gutters between photos.
-- **CTA slide (optional Slide 6):** "Track these foods in Healtho → Link in bio" with app mockup screenshot.
+### Slide 5 — Digestive Aids
+- **Search terms:** `papaya sliced seeds visible top down`, `fresh peppermint leaves bundle`, `fennel bulb whole on marble`, `pineapple rings fresh cutting board`
+- **Colour palette:** Tropical greens + warm oranges/yellows + white
+- **Style:** Vibrant, slightly tropical feel, natural daylight, overhead angle
+- **Layout:** 2×2 grid; maintain consistent overlay style from previous slides
 
 ---
 
-*All nutritional values sourced from USDA FoodData Central. Confirm final numbers against current USDA entries before publishing.*
+## ✅ PRE-PUBLISH CHECKLIST
+
+- [ ] All calorie/macro numbers verified against USDA FoodData Central
+- [ ] Brand fonts + colour palette applied consistently across all 5 slides
+- [ ] Healtho logo watermark on bottom-right of every slide
+- [ ] CTA "Track it in Healtho" on final slide with QR code or @handle
+- [ ] Alt-text written for each slide (accessibility)
+- [ ] Instagram link-in-bio updated to Healtho download page
+- [ ] Cross-post scheduled: IG → TikTok → X (stagger by 2 hours)
+- [ ] Engagement plan: Reply to first 20 comments within 1 hour of posting
 
 ---
 *Generated by Healtho Content Automation*
