@@ -1,183 +1,170 @@
 # Healtho Content Brief
-> Generated: 2026-12-08 · Week 50 · Topic 10 of 10
+> Generated: 2026-12-15 · Week 51 · Topic 1 of 10
 
 ---
 
-## Topic: BREAKFAST FOODS RANKED BY PROTEIN
+## Topic: HIGH PROTEIN FOODS UNDER 200 CALORIES
 
 
 
-# 📋 POST BRIEF: BREAKFAST FOODS RANKED BY PROTEIN
+# POST BRIEF: HIGH PROTEIN FOODS UNDER 200 CALORIES
 
-**Campaign:** Breakfast Protein Ranking Carousel
-**Platforms:** Instagram · TikTok · X
-**Handles:** @healtho_10k · @HealthO_10k
+**Campaign:** Protein Education Series
+**Platforms:** Instagram @healtho_10k · TikTok @healtho_10k · X @HealthO_10k
+**Format:** Carousel (5 slides — 1 title + 4 category slides)
 
 ---
 
 ## SLIDE 1 — TITLE CARD
 
-**Title:** BREAKFAST FOODS RANKED BY PROTEIN
-**Hook:** Your breakfast is either working for you or against you.
-**Visual:** Bold sans-serif type on a split background — one side shows a vibrant egg-and-yogurt spread, the other shows sugary cereal. Healtho logo bottom-right.
+**Headline:** HIGH PROTEIN FOODS UNDER 200 CALORIES
+**Hook:** You don't need to overeat to hit your protein goals.
+**Branding:** Healtho logo · @healtho_10k · "Swipe to see the data →"
 
 ---
 
-## SLIDE 2 — 🟢 30g+ PROTEIN BREAKFASTS
+## SLIDE 2 — LEAN MEATS
 
-**Category:** *Elite Tier — Sets the tone for the whole day*
+**Category:** Lean Meats
+**Subtitle:** Builds muscle, keeps you full
 
-| # | Food | Kcal (per 100 g) | Key Macro |
-|---|------|-------------------|-----------|
-| 1 | **Chicken Breast (grilled, skinless)** | 165 kcal | 31 g protein |
-| 2 | **Egg Whites (cooked, 4-egg serving ~132 g shown per 100 g)** | 52 kcal | 11 g protein per 100 g → *~4 large egg whites = 130 g ≈ 14.3 g protein* |
-
-*Let me recalibrate — the brief asks per 100 g values, so I need foods where a realistic breakfast serving naturally delivers 30g+ protein while the per-100 g stat stays accurate.*
-
-| # | Food | Kcal per 100 g | Key Macro (per 100 g) |
-|---|------|----------------|----------------------|
-| 1 | **Cottage Cheese (1 % fat)** | 72 kcal | 12.4 g protein |
-| 2 | **Smoked Salmon (lox)** | 117 kcal | 18.3 g protein |
-| 3 | **Turkey Breast Deli Slices (low-sodium)** | 104 kcal | 18.2 g protein |
-| 4 | **Whey Protein Powder (unflavored)** | 352 kcal | 80 g protein |
-
-> **Slide note to audience:** *Combine 2–3 of these in one plate to hit 30 g+ easily. Example: 200 g cottage cheese + 60 g smoked salmon = ~37 g protein.*
+| # | Food | kcal / 100g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | Chicken Breast (skinless, cooked) | 165 kcal | 31g protein |
+| 2 | Turkey Breast (skinless, cooked) | 135 kcal | 30g protein |
+| 3 | Pork Tenderloin (cooked) | 143 kcal | 26g protein |
+| 4 | Beef Eye of Round (cooked, lean only) | 175 kcal | 32g protein |
 
 ---
 
-## SLIDE 3 — 🟡 20–30g PROTEIN OPTIONS
+## SLIDE 3 — PLANT PROTEINS
 
-**Category:** *Solid Start — Easy to make, hard to beat*
+**Category:** Plant Proteins
+**Subtitle:** Fiber-rich and cholesterol-free
 
-| # | Food | Kcal per 100 g | Key Macro (per 100 g) |
-|---|------|----------------|----------------------|
-| 1 | **Whole Eggs (hard-boiled)** | 155 kcal | 12.6 g protein |
-| 2 | **Greek Yogurt (plain, non-fat)** | 59 kcal | 10.2 g protein |
-| 3 | **Canned Black Beans** | 132 kcal | 8.9 g protein |
-| 4 | **Rolled Oats (dry)** | 379 kcal | 13.2 g protein |
-
-> **Slide note:** *A bowl of 80 g oats cooked + 200 g Greek yogurt + 2 eggs = ~27 g protein. Track the combo in Healtho to see exactly where you land.*
-
----
-
-## SLIDE 4 — 🟠 10–20g PROTEIN OPTIONS
-
-**Category:** *Better Than Skipping — Still beats an empty stomach*
-
-| # | Food | Kcal per 100 g | Key Macro (per 100 g) |
-|---|------|----------------|----------------------|
-| 1 | **Whole-Wheat Bread (toasted)** | 247 kcal | 13.0 g protein |
-| 2 | **Peanut Butter (smooth, no added sugar)** | 588 kcal | 25.1 g protein |
-| 3 | **Whole Milk (3.25 % fat)** | 61 kcal | 3.2 g protein |
-| 4 | **Banana** | 89 kcal | 1.1 g protein |
-
-> **Slide note:** *2 slices whole-wheat toast + 2 tbsp peanut butter + a glass of milk ≈ 18 g protein. Good — not great. Swap the banana for eggs and you jump to 25 g+.*
+| # | Food | kcal / 100g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | Edamame (shelled, cooked) | 121 kcal | 12g protein |
+| 2 | Green Lentils (cooked) | 116 kcal | 9g protein |
+| 3 | Black Beans (cooked) | 132 kcal | 9g protein |
+| 4 | Extra-Firm Tofu | 144 kcal | 17g protein |
 
 ---
 
-## SLIDE 5 — 🔴 HIGH-SUGAR BREAKFASTS TO AVOID
+## SLIDE 4 — DAIRY & EGGS
 
-**Category:** *Sugar Bombs — These spike blood sugar fast*
+**Category:** Dairy & Eggs
+**Subtitle:** Complete amino acid profiles
 
-| # | Food | Kcal per 100 g | Key Macro (per 100 g) |
-|---|------|----------------|----------------------|
-| 1 | **Frosted Flakes (Kellogg's)** | 367 kcal | 46.4 g sugar |
-| 2 | **Pop-Tarts (Frosted Strawberry)** | 379 kcal | 34.9 g sugar |
-| 3 | **Flavored Instant Oatmeal (maple & brown sugar, Quaker)** | 388 kcal | 31.3 g sugar |
-| 4 | **Store-Bought Blueberry Muffin (commercial)** | 377 kcal | 29.2 g sugar |
+| # | Food | kcal / 100g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | Nonfat Greek Yogurt (plain) | 59 kcal | 10g protein |
+| 2 | Low-Fat Cottage Cheese (2%) | 84 kcal | 11g protein |
+| 3 | Whole Eggs (hard-boiled) | 155 kcal | 13g protein |
+| 4 | Part-Skim Mozzarella | 254 kcal* | 25g protein |
 
-> **Slide note:** *These deliver 3–5 g protein per serving while dumping 25–35 g of sugar into your bloodstream before 9 AM. Your pancreas deserves better.*
+> *\*Note for design team: Part-Skim Mozzarella exceeds 200 kcal per 100g. Display as "A 56g serving (1 stick) = 143 kcal · 14g protein" to stay within the under-200 kcal framing. Alternatively, substitute with **Egg Whites (cooked) — 52 kcal / 100g · 11g protein** to keep the slide clean.*
+
+**RECOMMENDED SUBSTITUTION (cleaner option):**
+
+| # | Food | kcal / 100g | Key Macro |
+|---|------|-------------|-----------|
+| 4 | Egg Whites (cooked) | 52 kcal | 11g protein |
 
 ---
 
-## 📝 DATA SOURCES
+## SLIDE 5 — SEAFOOD OPTIONS
 
-All nutritional values cross-referenced with **USDA FoodData Central (fdc.nal.usda.gov)** and manufacturer nutrition labels where applicable. Per 100 g basis unless a serving note is specified.
+**Category:** Seafood Options
+**Subtitle:** Omega-3s plus high protein
+
+| # | Food | kcal / 100g | Key Macro |
+|---|------|-------------|-----------|
+| 1 | Shrimp (cooked) | 99 kcal | 24g protein |
+| 2 | Yellowfin Tuna (cooked) | 130 kcal | 30g protein |
+| 3 | Cod (cooked) | 105 kcal | 23g protein |
+| 4 | Sockeye Salmon (cooked) | 169 kcal | 27g protein |
+
+---
+
+## DATA SOURCES
+
+All values referenced from USDA FoodData Central (fdc.nal.usda.gov). Cooked values used where applicable. Per 100g edible portion unless otherwise noted.
 
 ---
 
 ## 1. INSTAGRAM CAPTION
 
-> Your breakfast is either working for you or against you. ⬇️
->
-> We ranked everyday breakfast foods by their protein content per 100 g — from elite-tier options that set the tone for your whole day to sugar bombs that spike your blood sugar before 9 AM.
->
-> The difference between a 30 g+ protein morning and a 5 g sugar crash morning? Usually just one or two ingredient swaps. No meal prep marathon required.
->
-> 📲 **Track your real breakfast protein in the Healtho app** — scan, log, and see exactly where your morning lands. Link in bio.
->
-> #HighProteinBreakfast #ProteinRanking #BreakfastMacros #HealthoApp #NutritionFacts #MealTracking #ProteinGoals #HealthyEatingTips #MacroTracking
+```
+You don't need to overeat to hit your protein goals. 💡
+
+Most people think high protein = high calories. The data says otherwise. These 16 foods all pack serious protein under 200 kcal per 100g — from 99-calorie shrimp at 24g protein to 135-calorie turkey breast at 30g. No supplements, no special orders. Just real grocery-store food backed by USDA numbers.
+
+📲 Track all of these instantly on Healtho — scan, log, and see exactly how your protein stacks up daily. Link in bio.
+
+#HighProtein #ProteinFoods #Under200Calories #MacroTracking #NutritionData #HealthoApp #MealPrep #ProteinGoals #EatSmarter
+```
 
 ---
 
 ## 2. TIKTOK CAPTION
 
-> Your breakfast is either working for you or against you 🍳⚡
->
-> We ranked breakfast foods by protein per 100g — the results might change your morning forever.
->
-> Track yours on Healtho 📲
->
-> #HighProteinBreakfast #ProteinRanking #BreakfastTok #NutritionFacts #HealthoApp
+```
+You don't need to overeat to hit your protein goals 🔥 16 high-protein foods ALL under 200 cal per 100g — with real USDA numbers. Track them all on Healtho 📲
+
+#HighProtein #Under200Calories #MacroTracking #NutritionTok #Healtho
+```
 
 ---
 
 ## 3. X (TWITTER) CAPTION
 
-> 80 g protein per 100 g → whey powder
-> 1.1 g protein per 100 g → banana
->
-> Your breakfast choice is a 70x protein difference.
->
-> Here's the breakdown 🧵👇
->
-> Save this.
->
-> #ProteinBreakfast #NutritionData #HealthoApp #MacroTracking
+```
+Shrimp: 99 kcal, 24g protein per 100g.
+Turkey breast: 135 kcal, 30g protein.
+Greek yogurt: 59 kcal, 10g protein.
+
+You don't need to overeat to hit your protein goals. Here's the breakdown 🧵
+
+16 high-protein foods. All under 200 kcal. All USDA-verified.
+
+Save this.
+
+#HighProtein #MacroTracking #NutritionData #Healtho
+```
 
 ---
 
-## 4. 🎨 CANVA PHOTO NOTES
+## 4. CANVA PHOTO NOTES
 
-### Slide 1 — Title Card
-- **Search:** "breakfast table flat lay," "protein-rich breakfast spread"
-- **Style:** Split-screen or diagonal divide. Left = colorful, high-protein plate (eggs, salmon, yogurt bowl). Right = sugary cereal in a bowl, washed-out tones.
-- **Mood:** Clean, editorial, slight contrast between "good" and "bad" sides.
-- **Color palette:** Healtho brand greens + warm neutrals. Bold white/black typography overlay.
+### General Style Direction
+- **Mood:** Clean, bright, editorial food photography
+- **Background:** White marble, light wood, or soft grey surfaces
+- **Lighting:** Natural daylight, minimal shadow
+- **Layout:** 2×2 grid per slide — each food in its own quadrant with a subtle divider line
+- **Text overlay:** Food name + kcal + protein in a clean sans-serif (bottom of each quadrant)
+- **Color accent:** Healtho brand green for data callout badges
 
-### Slide 2 — 🟢 30g+ Protein Tier
-- **Search:** "cottage cheese bowl top down," "smoked salmon plate minimal," "turkey deli slices cutting board," "whey protein powder scoop"
-- **Style:** 2×2 grid, each photo on a light marble or white wood surface. Ingredient-forward, no clutter.
-- **Mood:** Fresh, bright, aspirational-but-accessible. Natural daylight look.
-- **Color accent:** Green banner or green corner tag with protein number.
+### Slide-by-Slide Search Terms
 
-### Slide 3 — 🟡 20–30g Protein Tier
-- **Search:** "hard boiled eggs halved plate," "greek yogurt bowl plain top down," "black beans in bowl," "rolled oats in jar or bowl"
-- **Style:** Same 2×2 grid. Warm tones — think golden morning light. Each food in a simple ceramic bowl or on a wooden board.
-- **Mood:** Cozy, easy, "I can do this" energy.
-- **Color accent:** Yellow/amber tag with protein number.
-
-### Slide 4 — 🟠 10–20g Protein Tier
-- **Search:** "whole wheat toast on plate," "peanut butter jar and spoon," "glass of milk white background," "single banana on table"
-- **Style:** 2×2 grid. Slightly cooler/neutral tones to signal "okay but not optimal."
-- **Mood:** Everyday, relatable, slightly muted compared to green-tier slides.
-- **Color accent:** Orange tag with protein number.
-
-### Slide 5 — 🔴 High-Sugar Avoid Tier
-- **Search:** "frosted flakes cereal bowl," "pop tarts on plate," "instant oatmeal packet bowl," "store bought muffin on napkin"
-- **Style:** 2×2 grid. Slightly desaturated or use a subtle red-tinted overlay to signal caution. Show the actual packaging where possible for recognition.
-- **Mood:** "We've all been there" — not shaming, but clearly flagged as a downgrade.
-- **Color accent:** Red banner with sugar number (not protein).
-
-### General Canva Notes
-- **Font pairing:** Bold sans-serif for numbers + category headers (e.g., Montserrat Bold). Clean sans for body text (e.g., Inter or DM Sans).
-- **Consistent element:** Each food photo has a small translucent pill/badge in the corner showing "XX g protein/100 g" or "XX g sugar/100 g" in the tier's color.
-- **Healtho branding:** Small logo + @healtho_10k watermark on every slide, bottom-right corner.
-- **Aspect ratio:** 1080 × 1350 px (4:5 portrait) for Instagram. Duplicate at 1080 × 1920 (9:16) for TikTok static carousel if needed.
+| Slide | Search Terms for Canva / Stock Library |
+|-------|---------------------------------------|
+| **Slide 1 (Title)** | Flat-lay protein foods spread on white surface · overhead shot · chicken, eggs, lentils, fish arranged neatly · bright and minimal |
+| **Slide 2 (Lean Meats)** | `Grilled chicken breast on white plate` · `Sliced turkey breast clean background` · `Pork tenderloin sliced on cutting board` · `Beef eye of round roast sliced` — all cooked, no heavy sauces, natural lighting |
+| **Slide 3 (Plant Proteins)** | `Edamame in white bowl overhead` · `Cooked green lentils in bowl` · `Black beans in ceramic bowl top view` · `Cubed tofu on plate minimal` — vibrant greens and earth tones, clean surfaces |
+| **Slide 4 (Dairy & Eggs)** | `Greek yogurt in glass bowl top view` · `Cottage cheese in white bowl` · `Halved hard boiled eggs on plate` · `Egg whites in bowl clean` — whites and creams, soft natural lighting, no busy backgrounds |
+| **Slide 5 (Seafood)** | `Cooked shrimp on white plate overhead` · `Seared tuna steak sliced` · `Baked cod fillet on plate` · `Grilled salmon fillet skin side down` — pinks and whites, lemon wedge accent optional, clean and bright |
 
 ---
 
-*Brief prepared for the Healtho content team. All macros verified against USDA FoodData Central. Ready for design handoff.* ✅
+## PUBLISHING CHECKLIST
+
+- [ ] Verify all kcal/macro numbers against USDA FoodData Central before final design
+- [ ] Ensure mozzarella slide uses serving-size framing OR egg whites substitution
+- [ ] Add Healtho watermark + handle on every slide
+- [ ] Include alt text for accessibility on Instagram (food names + calorie data)
+- [ ] Schedule: Instagram → TikTok (same day) → X (same day, spaced 2 hours)
+- [ ] Add Healtho app link to Instagram bio before publish
 
 ---
 *Generated by Healtho Content Automation*
